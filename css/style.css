@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* start header home section */
+
+.header-home{
+    height: 640px;
+    background-image: url(../img/WhatsApp\ Image\ 2025-08-02\ at\ 21.52.35_e355d14a.jpg);
+    background-size: cover;
+    background-position: center;
+    
+
+}
+.header-home h3{
+
+padding-top: 40px;
+padding-bottom: 100px;
+padding-left: 25px;
+border-radius: 20px;
+background-color: rgba(24, 212, 149,0.4);
+width: 80%;
+margin: auto;
+margin-top: 120px;
+color: white;
+font-size: 40px;
+line-height: 1.5;
+}
+
+
+/* end header home section */
+
+
+
+/* start school-home section */
+
+.school-home{
+    height: 450px;
+}
+
+.school-home h2{
+color: rgb(32, 44, 97);
+margin-top: 45px;
+margin-bottom: 15px;
+font-size: 30px;
+font-family:cursive;
+}
+.school-home hr{
+width: 15%;
+margin: auto;
+height: 7px;
+background-color: rgb(212, 86, 28);
+border: none;
+margin-bottom: 30px;
+}
+
+.school-home img{
+    width: 80%;
+}
+
+
+
+.school-home h3{
+    font-size: 26px;
+    font-family: cursive;
+    color: rgb(4, 245, 245);
+}
+.school-home p{
+    font-size: 18px;
+    font-family: cursive;
+    color: rgb(4, 39, 39);
+} 
+
+
+/* end school-home section */
+
+/* start touch-home section */
+
+ .touch-home{
+    background:url(../img/Path\ 62\ \(2\).png) ,url(../img/i-love-my-job-so-much_329181-2178\ \(1\).png);
+    background-size: cover;
+    background-position: center;
+    height: 710px;
+    padding-top: 40px;
+    margin-top: 30px;
+    padding-bottom: 50px;
+}
+.touch-home h2{
+    color:white;
+    font-size: 30px;
+    font-family: cursive;
+    
+     margin-bottom: 70px; 
+     text-align: center;
+}
+
+.touch-home img{
+    width: 80%;
+   
+   
+}
+@media screen and (max-width:991px) {
+    .touch-home{
+        height: fit-content;
+        padding-bottom: 100px;
+        padding-top: 90px;
+        margin-top: 70px;
+    }
+}
+
+.touch-home h3{
+    color: rgb(64, 236, 222);
+    text-align: left;
+    /* margin-left: 3px; */
+    margin-bottom:17px ;
+    margin-top: 7px;
+    font-family: monospace;
+    font-size: 24px;
+}
+.touch-home p{
+    color: rgb(33, 52, 163);
+    font-size: 15px;
+    font-family: cursive;
+    
+}
+
+
+/* end touch-home section */
+
+
+
+/* start footer-home section */
+
+/* body{max-width: 100%;} */
+
+
+.footer-home img{
+    margin-top: 36px;
+    width: 80%;
+    /* padding: 30px; */
+
+}
+.footer-home .container-fluid{
+    height:390px;
+    background-color:#148878 ;
+    border-top-left-radius: 180px;
+    border-top-right-radius: 180px;
+}
+
+
+
+
+
+.footer-home .container-fluid .firstheader{
+    color: white;
+    font-size: 21px;
+    font-size: 28px;
+
+   
+}
+ .footer-home .container-fluid .firstp{
+    color: white;
+    
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+.footer-home .rightheader{
+    color:rgb(197, 197, 116);
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-family: cursive;
+    
+}
+.footer-home .rightp{
+    color: white;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    font-family: cursive;
+}
+.last{
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-family: cursive;
+} 
+
+@media screen and (max-width:991px) {
+    .footer-home .container-fluid{
+        height: fit-content;
+         padding-bottom: 50px;
+    }
+    .footer-home .container .firstdiv{
+        flex-wrap: wrap;
+    }
+    
+}
+@media screen and (max-width:767px) {
+.footer-home .container-fluid{
+border-top-left-radius: 100px;
+border-top-right-radius: 100px;
+}}
+/* end footer-home section */
